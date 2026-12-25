@@ -1,0 +1,35 @@
+:root{--navy:#1d3f72;--ink:#111;--muted:#444;--line:#d9dee7;--bg:#fff;--soft:#f4f6fa}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Calibri","Carlito","Segoe UI","Liberation Sans",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px}
+a{color:var(--navy)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+header.site{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:10}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 22px;flex-wrap:wrap}
+.brand{font-weight:700;color:var(--navy);font-size:1.15rem;text-decoration:none}
+nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-size:.95rem}
+nav a:hover{color:var(--navy)}
+.hero{background:var(--navy);color:#fff;padding:72px 0 64px}
+.hero h1{margin:0 0 8px;font-size:2.4rem;line-height:1.15}
+.hero p.tag{font-size:1.25rem;margin:0 0 18px;opacity:.95}
+.hero p{max-width:680px;margin:0 0 24px}
+.btn{display:inline-block;background:#fff;color:var(--navy);padding:11px 22px;border-radius:6px;font-weight:700;text-decoration:none;margin-right:10px}
+.btn.alt{background:transparent;color:#fff;border:1.5px solid #fff}
+section{padding:54px 0;border-bottom:1px solid var(--line)}
+section.soft{background:var(--soft)}
+h2{margin:0 0 22px;color:var(--navy);font-size:1.6rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px 20px}
+.card h3{margin:0 0 6px;font-size:1.05rem;color:var(--navy)}
+.card p{margin:0;color:var(--muted);font-size:.96rem}
+.stat{font-size:1.9rem;font-weight:700;color:var(--navy);line-height:1.1;margin-bottom:4px}
+table{border-collapse:collapse;width:100%}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:700;width:30%}
+details{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 18px;margin-top:14px}
+summary{cursor:pointer;font-weight:700;color:var(--navy)}
+.tech p{margin:.6em 0;font-size:.95rem}
+.contact-box{background:var(--navy);color:#fff;border-radius:10px;padding:34px 30px}
+.contact-box a{color:#fff}
+footer{padding:28px 0;color:var(--muted);font-size:.9rem}
+@media(max-width:620px){.hero h1{font-size:1.9rem}nav a{margin-left:12px}td:first-child{width:auto}}
