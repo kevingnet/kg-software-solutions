@@ -30,8 +30,8 @@ h3{color:var(--text)}
 .stat{font-size:1.9rem;font-weight:700;color:var(--accent);line-height:1.1;margin-bottom:4px}
 .service-card{padding:0;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
 .service-card:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:var(--shadow);color:inherit}
-.services-grid{display:grid;align-items:start;grid-template-columns:repeat(2,1fr);gap:1rem}
-.service-card img{display:block;width:100%;height:auto;background:var(--bg-elevated)}
+.services-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.service-card img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;background:var(--bg-elevated)}
 .service-card .body{padding:1rem 1.35rem 1.25rem}
 .service-card h3{font-size:.95rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin:0 0 .55rem}
 .service-card .more{display:inline-block;margin-top:10px;font-size:.9rem;color:var(--link)}
